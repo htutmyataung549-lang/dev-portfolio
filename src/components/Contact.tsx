@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { Dispatch, SetStateAction } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
@@ -15,6 +16,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { PERSONAL_INFO } from "@/data/portfolioData";
+import type { AlertState } from "@/components/AlertToast";
 
 // Validation Schema
 const contactSchema = z.object({
@@ -44,6 +46,10 @@ const contactSchema = z.object({
 
 type ContactFormData = z.infer<typeof contactSchema>;
 
+interface ContactProps {
+  triggerAlert?: Dispatch<SetStateAction<AlertState>>;
+}
+
 const CONFETTI_PIECES = Array.from({ length: 28 }, (_, i) => {
   const angle = (i / 28) * Math.PI * 2;
   const distance = 90 + (i % 4) * 42;
@@ -66,7 +72,7 @@ const CONFETTI_PIECES = Array.from({ length: 28 }, (_, i) => {
   };
 });
 
-export default function Contact() {
+export default function Contact({ triggerAlert }: ContactProps) {
   const [celebrating, setCelebrating] = useState(false);
 
   const {
@@ -91,6 +97,12 @@ export default function Contact() {
       const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
       if (!accessKey) {
+        triggerAlert?.({
+          show: true,
+          type: "error",
+          title: "Configuration Error",
+          message: "Web3Forms API Key is missing.",
+        });
         toast.error("Web3Forms API Key is missing.");
         return;
       }
@@ -115,21 +127,37 @@ export default function Contact() {
       const result = await response.json();
 
       if (response.ok && result.success) {
-        // toast.success("Message sent successfully!", {
-        //   description: "Thank you! I'll get back to you soon.",
-        // });
-
+        triggerAlert?.({
+          show: true,
+          type: "success",
+          title: "Message Sent!",
+          message: "Thank you! I'll get back to you soon.",
+        });
         triggerCelebration();
         reset();
       } else {
+        const errorMsg = result.message || "Please try again later.";
+        triggerAlert?.({
+          show: true,
+          type: "error",
+          title: "Submission Failed",
+          message: errorMsg,
+        });
         toast.error("Submission Failed", {
-          description: result.message || "Please try again later.",
+          description: errorMsg,
         });
       }
     } catch {
+      const networkMsg =
+        "Unable to connect. Please check your internet connection.";
+      triggerAlert?.({
+        show: true,
+        type: "error",
+        title: "Network Error",
+        message: networkMsg,
+      });
       toast.error("Network Error", {
-        description:
-          "Unable to connect. Please check your internet connection.",
+        description: networkMsg,
       });
     }
   };
