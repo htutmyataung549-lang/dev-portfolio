@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Roboto, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "sonner";
+import SplashProvider from "@/components/ui/SplashProvider";
 
 const roboto = Roboto({
   subsets: ["latin"],
@@ -28,7 +29,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${roboto.variable} ${jetbrainsMono.variable}`}>
       <body className="font-sans antialiased bg-[#080510] text-white">
-        {children}
+        <SplashProvider>{children}</SplashProvider>
         <Toaster position="top-right" richColors theme="dark" />
       </body>
     </html>

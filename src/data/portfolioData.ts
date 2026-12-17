@@ -1,3 +1,4 @@
+import { icons } from "lucide-react";
 import {
   siNextdotjs,
   siReact,
@@ -18,6 +19,7 @@ import {
   siJenkins,
   siTailwindcss,
   siLinux,
+  siReactivex,
 } from "simple-icons";
 
 export interface Project {
@@ -65,6 +67,7 @@ export const PERSONAL_INFO = {
 export const skills = [
   { name: "Next.js", icon: siNextdotjs },
   { name: "React", icon: siReact },
+  {name: "React Native" , icon: siReact },
   { name: "Node.js", icon: siNodedotjs },
   { name: "TypeScript", icon: siTypescript },
   { name: "JavaScript", icon: siJavascript },
