@@ -55,11 +55,11 @@ export default function Navbar() {
 
         <a
           href={PERSONAL_INFO.resumeUrl}
-          download="Htut-Myat-Aung-CV.pdf"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-linear-to-r from-purple-600 to-indigo-600 text-white text-sm font-medium"
+          download="Htut Myat Aung (FullStack Developer).pdf"
+          className="hidden lg:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-linear-to-r from-purple-600 to-indigo-600 text-white text-sm font-medium"
         >
           <FileText className="w-4 h-4" />
-          Download CV
+          Download Resume
         </a>
 
         <button

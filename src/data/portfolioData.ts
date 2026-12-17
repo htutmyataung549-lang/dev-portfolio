@@ -54,12 +54,12 @@ export const PERSONAL_INFO = {
   name: "Htut Myat Aung",
   role: "Full Stack Developer",
   tagline:
-    "I build modern web applications with Next.js, React, Node.js, Java Spring Boot and more.",
+    "I build modern web applications with Next.js, React, Node.js, and Java Spring Boot, while expanding my skills in mobile application development with React Native and Expo.",
   email: "htutmyataung549@gmail.com",
   github: "https://github.com/htutmyataung549-lang",
   linkedin: "https://linkedin.com",
   telegram: "https://t.me",
-  resumeUrl: "/certificates/resume.pdf",
+  resumeUrl: "/certificates/Htut Myat Aung (FullStack Developer).pdf",
 };
 
 export const skills = [
