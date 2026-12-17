@@ -1,17 +1,17 @@
-
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Code2, Terminal } from "lucide-react";
+import Snowfall from "../SnowFall";
 
 interface SplashScreenProps {
   onComplete: () => void;
 }
 
-export default function SplashScreen({
-  onComplete,
-}: SplashScreenProps) {
+
+
+export default function SplashScreen({ onComplete }: SplashScreenProps) {
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
@@ -44,11 +44,11 @@ export default function SplashScreen({
         transition={{ duration: 0.7 }}
         className="fixed inset-0 z-99999 flex items-center justify-center bg-[#090612]"
       >
+        <Snowfall />
         {/* Background Glow */}
         <div className="absolute w-100 h-100 bg-purple-600/10 blur-[130px] rounded-full" />
 
         <div className="relative z-10 flex flex-col items-center">
-
           {/* Logo */}
           <motion.div
             initial={{ opacity: 0, scale: 0.5 }}
@@ -117,7 +117,6 @@ export default function SplashScreen({
           >
             Building Digital Experiences
           </motion.p>
-
         </div>
       </motion.div>
     </AnimatePresence>
