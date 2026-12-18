@@ -173,7 +173,7 @@ export const PROJECTS_DATA: Project[] = [
 
 export const CERTIFICATES_DATA: Certificate[] = [
   {
-    id: 8,
+    id: 1,
     title: "Web Development Foundation Class",
     issuer: "Web Development Course",
     date: "Feb 2025",
@@ -182,7 +182,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/coder.png",
   },
   {
-    id: 7,
+    id: 2,
     title: "Professional React & Full-Stack Web Development",
     issuer: "Web Development Bootcamp",
     date: "October 2025",
@@ -192,7 +192,21 @@ export const CERTIFICATES_DATA: Certificate[] = [
   },
 
   {
-    id: 1,
+    id: 3,
+    title: "Commonwealth Bank — Software Engineering Job Simulation",
+    issuer: "Forage",
+    date: "December 2026",
+    badgeColor: "from-purple-500 to-pink-500",
+    skills: [
+      "Modified an existing .NET backend and React/Redux frontend",
+      "Implemented client requests and xUnit coverage for GetForUser",
+      "Created a branch, pushed changes, and opened a Pull Request",
+    ],
+    image: "/certificates/forage.png",
+  },
+
+  {
+    id: 4,
     title: "CS50's Introduction to Computer Science",
     issuer: "Harvard University (CS50x)",
     date: "August 2026",
@@ -201,7 +215,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/CS50x.png",
   },
   {
-    id: 2,
+    id: 5,
     title: "LFS101: Introduction to Linux",
     issuer: "The Linux Foundation",
     date: "November 2026",
@@ -215,7 +229,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/linux-foundation.png",
   },
   {
-    id: 3,
+    id: 6,
     title: "Git for Beginners / Level 1",
     issuer: "KodeKloud",
     date: "2026",
@@ -224,7 +238,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/git.png",
   },
   {
-    id: 4,
+    id: 7,
     title: "Docker Level 1",
     issuer: "KodeKloud",
     date: "2026",
@@ -238,7 +252,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/docker.png",
   },
   {
-    id: 5,
+    id: 8,
     title: "Kubernetes Level 1",
     issuer: "KodeKloud",
     date: "2026",
@@ -247,7 +261,7 @@ export const CERTIFICATES_DATA: Certificate[] = [
     image: "/certificates/kubernetes.png",
   },
   {
-    id: 6,
+    id: 9,
     title: "Jenkins Level 1",
     issuer: "KodeKloud",
     date: "2026",
