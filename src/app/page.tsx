@@ -61,6 +61,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import AlertToast, { AlertState } from "@/components/AlertToast";
 import Snowfall from "@/components/SnowFall";
+import WhyHireMe from "@/components/WhyHireMe";
 
 export default function HomePage() {
   const [alert, setAlert] = useState<AlertState>({
@@ -100,6 +101,7 @@ export default function HomePage() {
         <main>
           <Hero />
           <About />
+          <WhyHireMe/>
           <Projects />
           <Skills />
           <Certificates />

@@ -67,7 +67,7 @@ export const PERSONAL_INFO = {
 export const skills = [
   { name: "Next.js", icon: siNextdotjs },
   { name: "React", icon: siReact },
-  {name: "React Native" , icon: siReact },
+  { name: "React Native", icon: siReact },
   { name: "Node.js", icon: siNodedotjs },
   { name: "TypeScript", icon: siTypescript },
   { name: "JavaScript", icon: siJavascript },
@@ -173,6 +173,25 @@ export const PROJECTS_DATA: Project[] = [
 
 export const CERTIFICATES_DATA: Certificate[] = [
   {
+    id: 8,
+    title: "Web Development Foundation Class",
+    issuer: "Web Development Course",
+    date: "Feb 2025",
+    badgeColor: "from-purple-500 to-pink-500",
+    skills: ["Html,Css, Tailwind , Bootstrap", "Javascript"],
+    image: "/certificates/coder.png",
+  },
+  {
+    id: 7,
+    title: "Professional React & Full-Stack Web Development",
+    issuer: "Web Development Bootcamp",
+    date: "October 2025",
+    badgeColor: "from-purple-500 to-pink-500",
+    skills: ["React", "Next.js", "REST APIs", "Modern UI/UX"],
+    image: "/certificates/code-lab.jpg",
+  },
+
+  {
     id: 1,
     title: "CS50's Introduction to Computer Science",
     issuer: "Harvard University (CS50x)",
@@ -235,14 +254,5 @@ export const CERTIFICATES_DATA: Certificate[] = [
     badgeColor: "from-rose-500 to-amber-500",
     skills: ["CI/CD Pipelines", "Automated Builds", "Webhooks", "Build Agents"],
     image: "/certificates/jenkins.png",
-  },
-  {
-    id: 7,
-    title: "Professional React & Full-Stack Web Development",
-    issuer: "Web Development Bootcamp",
-    date: "October 2025",
-    badgeColor: "from-purple-500 to-pink-500",
-    skills: ["React", "Next.js", "REST APIs", "Modern UI/UX"],
-    image: "/certificates/code-lab.jpg",
   },
 ];
